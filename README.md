@@ -16,11 +16,12 @@ Na prática isso vira agente de atendimento e triagem, CRM, painel interno ou co
 
 ## Projetos em destaque
 
+- [tokenguard](https://github.com/beconinck/tokenguard): plugin e CLI para auditar a fatura real do Claude Code (cache, tokens e arquivos pesados)
 - [wacrm-br](https://github.com/beconinck/wacrm-br): CRM de WhatsApp para pequenas empresas no Brasil
 - [invoify-br](https://github.com/beconinck/invoify-br): Gera faturas com Pix, CPF/CNPJ e valores em real
 - [pme-dashboard-lp-br](https://github.com/beconinck/pme-dashboard-lp-br): Painel e landing page para pequenas empresas
 
-Os três partem de bases de código aberto. Eu adaptei a interface e o idioma, e incluí meios de pagamento usados no Brasil.
+Os três projetos em português partem de bases de código aberto. Eu adaptei a interface e o idioma, e incluí meios de pagamento usados no Brasil.
 
 ## Stack
 
